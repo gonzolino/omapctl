@@ -1,4 +1,4 @@
-FROM golang:1.26.4-trixie AS builder
+FROM golang:1.27rc2-trixie AS builder
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     golang \
